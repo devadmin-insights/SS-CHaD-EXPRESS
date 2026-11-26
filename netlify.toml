@@ -1,0 +1,8 @@
+# Netlify settings for the SS Chad Express website.
+#
+# Netlify publishes only the "site" folder. Everything else in this
+# repository (source photos, scanned documents, this file) stays out
+# of the live site. There is no build step: the site is plain HTML.
+
+[build]
+  publish = "site"

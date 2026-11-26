@@ -128,6 +128,18 @@ a[href^="tel:"] { white-space: nowrap; }
 .section--dark .quote__mark { color: #ff4d5e; }
 .section--dark .quote figcaption { color: #c9c9c9; }
 
+/* Numbered reasons */
+.lead { display: flex; flex-direction: column; gap: 20px; max-width: 780px; }
+.keepcase { text-transform: none; }
+.reasons-block { display: flex; flex-direction: column; gap: 22px; }
+.reasons { list-style: none; margin: 0; padding: 0; columns: 2 400px; column-gap: 56px; }
+.reasons li { break-inside: avoid; display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 0 8px; padding: 14px 0; border-top: 1px solid var(--line); }
+.reasons__n { font-family: var(--display); font-weight: 800; font-size: 34px; line-height: 1; color: var(--red); }
+.reasons strong { display: block; font-family: var(--display); font-weight: 700; font-size: 24px; line-height: 1.15; text-transform: uppercase; }
+.section--dark .reasons li { border-top-color: #3a3a3a; }
+.section--dark .reasons__n { color: #ff4d5e; }
+.section--dark .bigstat b { color: #ff4d5e; }
+
 /* Customers section */
 .bigstat b { display: block; font-family: var(--display); font-weight: 800; font-size: 150px; line-height: 0.88; letter-spacing: -0.01em; color: var(--red); }
 .bigstat span { display: block; font-family: var(--display); font-weight: 700; font-size: 30px; line-height: 1.1; text-transform: uppercase; margin-top: 6px; }
